@@ -12,10 +12,17 @@ Our app will help Estonias look up the prices changes in grocery stores and will
 
 ## OWASP report
 
-https://github.com/OWASP/owasp-mastg/blob/master/Document/0x05h-Testing-Platform-Interaction.md#testing-app-permissions-mstg-platform-1
 
-Platform Interaction Requirements MSTG-PLATFORM-1 The app only requests the minimum set of permissions necessary.
+MSTG-PLATFORM-1 - The app only requests the minimum set of permissions necessary.
 
-https://github.com/OWASP/owasp-mastg/blob/master/Document/0x05i-Testing-Code-Quality-and-Build-Settings.md#testing-for-debugging-code-and-verbose-error-logging-mstg-code-4
+Link to github: [Test case](https://github.com/OWASP/owasp-mastg/blob/master/Document/0x05h-Testing-Platform-Interaction.md#testing-app-permissions-mstg-platform-1)
 
-Code Quality and Build Setting Requirements Checking for Weaknesses in Third Party Libraries (MSTG-CODE-5) 									
+***
+
+MSTG-CODE-5 - Checking for Weaknesses in Third Party Libraries 
+
+
+
+Link to github: [Test case](https://github.com/OWASP/owasp-mastg/blob/master/Document/0x05i-Testing-Code-Quality-and-Build-Settings.md#testing-for-debugging-code-and-verbose-error-logging-mstg-code-4)
+
+									
