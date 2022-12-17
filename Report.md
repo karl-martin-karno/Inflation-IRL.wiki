@@ -13,13 +13,13 @@ Our app will help Estonias look up the prices changes in grocery stores and will
 ## OWASP report
 
 
-## MSTG-PLATFORM-1   -   The app only requests the minimum set of permissions necessary.
+### MSTG-PLATFORM-1   -   The app only requests the minimum set of permissions necessary.
 
 Link to github: [Test case](https://github.com/OWASP/owasp-mastg/blob/master/Document/0x05h-Testing-Platform-Interaction.md#testing-app-permissions-mstg-platform-1)
 
 ***
 
-## MSTG-CODE-5   -   Checking for Weaknesses in Third Party Libraries 
+### MSTG-CODE-5   -   Checking for Weaknesses in Third Party Libraries 
 
 
 
