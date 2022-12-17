@@ -11,3 +11,7 @@ Our app will help Estonias look up the prices changes in grocery stores and will
 ## Brief report about project experience
 
 ## OWASP report
+
+https://github.com/OWASP/owasp-mastg/blob/master/Document/0x05h-Testing-Platform-Interaction.md#testing-app-permissions-mstg-platform-1
+
+Platform Interaction Requirements MSTG-PLATFORM-1 The app only requests the minimum set of permissions necessary.
