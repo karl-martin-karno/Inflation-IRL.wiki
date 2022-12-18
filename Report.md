@@ -110,8 +110,15 @@ After looking over the code, it can be said that all the permissions are handled
 
 ### MSTG-CODE-5   -   Checking for Weaknesses in Third Party Libraries 
 
+Link to github: [Test case](https://github.com/OWASP/owasp-mastg/blob/master/Document/0x05i-Testing-Code-Quality-and-Build-Settings.md#checking-for-weaknesses-in-third-party-libraries-mstg-code-5)
+
+Android apps often make use of third party libraries. These third party libraries accelerate development as the developer has to write less code in order to solve a problem.
+
+As well, we wanted to make use of the libraries to make our work faster and easier. 
 
 
-Link to github: [Test case](https://github.com/OWASP/owasp-mastg/blob/master/Document/0x05h-Testing-Platform-Interaction.md#testing-javascript-execution-in-webviews-mstg-platform-5)
+
+
+[![Screenshot-2022-12-18-at-17-31-49.png](https://i.postimg.cc/8z65KNP9/Screenshot-2022-12-18-at-17-31-49.png)](https://postimg.cc/9DcCz39Y)
 
 									
