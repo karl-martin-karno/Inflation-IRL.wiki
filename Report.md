@@ -15,6 +15,9 @@ Our app will help Estonias look up the prices changes in grocery stores and will
 
 Which functional feature blocks does the project fulfil?
 What other technologies, libraries you used in your project.
+Here are the libraries  used in our project:
+![Libraries used](https://ibb.co/VLDLSNC)
+
 Who worked on what? What went well? What went south?
 What would you add/do if you had more time?
 What was the most challenging problem?
