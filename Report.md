@@ -40,7 +40,7 @@ Firebase for data storage
 
 * Karl Erik 
 * Kaspar - integrating Google ML kit, made a prototype in Figma, created the UI, added navigation
-* Karl-Martin focused on the data parsing, added Firestore DB to the project and developed the wiki page.
+* Karl-Martin - focused on the data parsing, added Firestore DB to the project and developed the wiki page.
 * Kristen - added getting the correct store based on gps location and some data parsing.
 
 ### What would you add/do if you had more time?
