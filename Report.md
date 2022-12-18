@@ -43,7 +43,7 @@ Google Places API to get the store the user is located in.
 ### Who worked on what?
 
 * Karl Erik 
-* Kaspar - integrating Google ML kit, made a prototype in Figma, created the UI, added navigation
+* Kaspar - integrating Google ML kit, prototyping in Figma, created the UI, added navigation
 * Karl-Martin - focused on the data parsing, added Firestore DB to the project and developed the wiki page.
 * Kristen - added getting the correct store based on gps location and some data parsing.
 
