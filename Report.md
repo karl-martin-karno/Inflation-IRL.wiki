@@ -97,6 +97,10 @@ Definitely trying to get info from the dynamic websites. This we did not manage 
 
 Link to github: [Test case](https://github.com/OWASP/owasp-mastg/blob/master/Document/0x05h-Testing-Platform-Interaction.md#testing-app-permissions-mstg-platform-1)
 
+When testing app permissions the goal is to try and reduce the amount of permissions used by your app to the absolute minimum. While going through each permission, remember that it is best practice first to try and evaluate whether your app needs to use this permission because many functionalities such as taking a photo can be done without, limiting the amount of access to sensitive data. If permissions are required you will then make sure that the request/response to access the permission is handled handled correctly.
+
+
+
 ***
 
 ### MSTG-CODE-5   -   Checking for Weaknesses in Third Party Libraries 
