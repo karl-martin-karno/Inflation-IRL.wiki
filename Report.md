@@ -35,6 +35,8 @@ JSoup and Ion for making http requests and parsing the html response
 
 Firebase for data storage
 
+Google Places API to get the store the user is located in.
+
 
 ### Who worked on what? What went well? What went south?
 
