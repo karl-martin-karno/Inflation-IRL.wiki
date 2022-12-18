@@ -39,7 +39,7 @@ Firebase for data storage
 ### Who worked on what? What went well? What went south?
 
 * Karl Erik 
-* Kaspar 
+* Kaspar - integrating Google ML kit, made a prototype in Figma, created the UI, added navigation
 * Karl-Martin focused on the data parsing, added Firestore DB to the project and developed the wiki page.
 * Kristen 
 
