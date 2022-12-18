@@ -116,9 +116,13 @@ Android apps often make use of third party libraries. These third party librarie
 
 As well, we wanted to make use of the libraries to make our work faster and easier. 
 
-
+For testing we followed the instructions on the provided gitHub page. After getting it to work, we got the following result:
 
 
 [![Screenshot-2022-12-18-at-17-31-49.png](https://i.postimg.cc/wvvYrQQM/Screenshot-2022-12-18-at-17-31-49.png)](https://postimg.cc/Y4JPGgVB)
 
+Overall majority of the dependencies passed. Only 8 of them had some issues. Out of these 5 have been reported with high severity. 
+
+Most of these need to be fixed if we want to deploy the application because the older versions can lead to security vulnerabilities. As well, not all the used dependencies have safe versions available. These libraries have to be replaced and definitely need further investigation if deployment is in the mind. 
+ 
 									
