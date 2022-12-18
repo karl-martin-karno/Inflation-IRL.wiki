@@ -47,6 +47,8 @@ Firebase for data storage
 
 We would definitely add more stores in app options. It was quite difficult to get all the data from websites. Most of the e-shops do not use barcode search option thus making it difficult to get price info about the product. As well, parsing it is much more difficult for dynamic websites. 
 
+Would have started earlier to implement the idea.
+
 ### What was the most challenging problem?
 
 Definitely trying to get info from the dynamic websites. This we did not manage for the prototype because of the time issues.  
