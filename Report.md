@@ -38,12 +38,17 @@ Firebase for data storage
 Google Places API to get the store the user is located in.
 
 
-### Who worked on what? What went well? What went south?
+### Who worked on what?
 
 * Karl Erik 
 * Kaspar - integrating Google ML kit, made a prototype in Figma, created the UI, added navigation
 * Karl-Martin - focused on the data parsing, added Firestore DB to the project and developed the wiki page.
 * Kristen - added getting the correct store based on gps location and some data parsing.
+
+### What went well?
+
+### What went south?
+Google ML kit has an example project with quite a few examples. Ideally, we would have replaced our barcode scanning view with video object detection (identical to this https://i.imgur.com/vPzrCF4.gif) however integrating this proved to be challenging as the example code is written 2 years ago and the project dependencies clashed. Adding this would have substantially improved the user experience.
 
 ### What would you add/do if you had more time?
 
