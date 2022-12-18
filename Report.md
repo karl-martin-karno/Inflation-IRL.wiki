@@ -2,6 +2,9 @@
 
 ## Technical README
 
+Our project was developed using android studio. It was tested both on the simulators and physical devices. 
+All the used and needed libraries are mentioned in the next block. 
+
 
 ## The concept story
 
@@ -73,10 +76,10 @@ com.google.android.libraries.places:places:2.7.0
 
 ### Who worked on what? What went well? What went south?
 
-* Karl Erik was the lead developer
-* Kaspar developer and UI designer
-* Karl-Martin focused on the data parsing and developed the wiki page
-* Kristen focused on the location functionality, helped with parsing and wiki.
+* Karl Erik 
+* Kaspar 
+* Karl-Martin focused on the data parsing, added Firestore DB to the project and developed the wiki page.
+* Kristen 
 
 ### What would you add/do if you had more time?
 
