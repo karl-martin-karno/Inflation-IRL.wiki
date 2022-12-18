@@ -3,7 +3,6 @@
 ## Technical README
 
 Our project was developed using android studio. It was tested both on the simulators and physical devices. 
-All the used and needed libraries are mentioned in the next block. 
 
 
 ## The concept story
