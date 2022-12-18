@@ -13,10 +13,10 @@ Our app will help Estonias look up the prices changes in grocery stores and will
 
 
 
-Which functional feature blocks does the project fulfil?
-What other technologies, libraries you used in your project.
-Here are the libraries  used in our project:
+### Which functional feature blocks does the project fulfil?
 
+
+### What other technologies, libraries you used in your project.
 
 androidx.appcompat:appcompat:1.5.1
 
@@ -63,11 +63,12 @@ androidx.navigation:navigation-ui:2.5.3
 
 com.google.android.libraries.places:places:2.7.0
 
-</div><br></b>
 
-Who worked on what? What went well? What went south?
-What would you add/do if you had more time?
-What was the most challenging problem?
+### Who worked on what? What went well? What went south?
+
+### What would you add/do if you had more time?
+
+### What was the most challenging problem?
 
 
 ## OWASP report
