@@ -49,7 +49,7 @@ Google Places API to get the store the user is located in.
 
 ### What went well?
 
-Although it wasn't initially planned like this, we ended up implementing features similar to what we have done in homeworks/projects.
+Although it wasn't initially planned like this, we ended up implementing features similar to what we have done in homeworks/projects. So, we got to utilize the knowledge we learned from the course.
 
 ### What went south?
 Google ML kit has an example project with quite a few examples. Ideally, we would have replaced our barcode scanning view with video object detection (identical to this https://i.imgur.com/vPzrCF4.gif) however implementing this proved to be much more challenging than expected. Example code from the Google ML project is written 2 years ago and the project dependencies clashed with ours. If we had managed to add this it would have substantially improved the user experience of our application. We settled on a simpler solution.
