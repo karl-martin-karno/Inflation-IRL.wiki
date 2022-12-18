@@ -16,7 +16,54 @@ Our app will help Estonias look up the prices changes in grocery stores and will
 Which functional feature blocks does the project fulfil?
 What other technologies, libraries you used in your project.
 Here are the libraries  used in our project:
-![Libraries used](https://ibb.co/VLDLSNC)
+
+
+androidx.appcompat:appcompat:1.5.1
+
+com.google.mlkit:barcode-scanning:17.0.3
+
+androidx.constraintlayout:constraintlayout:2.1.4
+
+androidx.core:core-ktx:1.9.0
+
+androidx.test.espresso:espresso-core:3.5.0
+
+com.google.firebase:firebase-bom:28.0.1
+
+com.google.firebase:firebase-firestore-ktx
+
+com.google.firebase:firebase-storage-ktx
+
+com.koushikdutta.ion:ion:3.1.0
+
+org.jsoup:jsoup:1.14.3
+
+androidx.test.ext:junit:1.1.4
+
+junit:junit:4.13.2
+
+com.google.android.material:material:1.7.0
+
+com.google.android.material:material:1.7.0
+
+androidx.navigation:navigation-compose:2.5.3
+
+androidx.navigation:navigation-dynamic-features-fragment:2.5.3
+
+androidx.navigation:navigation-fragment-ktx:2.5.3
+
+androidx.navigation:navigation-fragment:2.5.3
+
+androidx.navigation:navigation-testing:2.5.3
+
+
+androidx.navigation:navigation-ui-ktx:2.5.3
+
+androidx.navigation:navigation-ui:2.5.3
+
+com.google.android.libraries.places:places:2.7.0
+
+</div><br></b>
 
 Who worked on what? What went well? What went south?
 What would you add/do if you had more time?
