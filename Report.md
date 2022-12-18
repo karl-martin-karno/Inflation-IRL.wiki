@@ -15,6 +15,13 @@ Our app will help Estonias look up the prices changes in grocery stores and will
 
 ### Which functional feature blocks does the project fulfil?
 
+Our project uses:
+
+Persistent Storage - Cloud storage (Firestore DB)
+Camera API
+Integrating with Web service(parsing)
+Location-awareness
+
 
 ### What other technologies, libraries you used in your project.
 
