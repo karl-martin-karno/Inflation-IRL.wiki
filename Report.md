@@ -4,6 +4,8 @@
 
 Our project was developed using android studio. It was tested both on the simulators and physical devices. 
 
+* Run the sample code on your Android device or emulator. 
+
 
 ## The concept story
 
