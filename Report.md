@@ -28,50 +28,13 @@ Our project uses:
 
 ### What other technologies, libraries you used in your project.
 
-androidx.appcompat:appcompat:1.5.1
+Google Material UI BottomNavigationView together with navigation graph for consistent and predictable user experience 
 
-com.google.mlkit:barcode-scanning:17.0.3
+Barcode Scanner from Google Machine Learning kit - detecting barcode from still images
 
-androidx.constraintlayout:constraintlayout:2.1.4
+JSoup and Ion for making http requests and parsing the html response
 
-androidx.core:core-ktx:1.9.0
-
-androidx.test.espresso:espresso-core:3.5.0
-
-com.google.firebase:firebase-bom:28.0.1
-
-com.google.firebase:firebase-firestore-ktx
-
-com.google.firebase:firebase-storage-ktx
-
-com.koushikdutta.ion:ion:3.1.0
-
-org.jsoup:jsoup:1.14.3
-
-androidx.test.ext:junit:1.1.4
-
-junit:junit:4.13.2
-
-com.google.android.material:material:1.7.0
-
-com.google.android.material:material:1.7.0
-
-androidx.navigation:navigation-compose:2.5.3
-
-androidx.navigation:navigation-dynamic-features-fragment:2.5.3
-
-androidx.navigation:navigation-fragment-ktx:2.5.3
-
-androidx.navigation:navigation-fragment:2.5.3
-
-androidx.navigation:navigation-testing:2.5.3
-
-
-androidx.navigation:navigation-ui-ktx:2.5.3
-
-androidx.navigation:navigation-ui:2.5.3
-
-com.google.android.libraries.places:places:2.7.0
+Firebase for data storage
 
 
 ### Who worked on what? What went well? What went south?
