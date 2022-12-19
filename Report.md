@@ -52,9 +52,9 @@ Our app will help to look up the price changes in Estonian grocery stores and wi
 Our project uses:
 
 * Persistent Storage - Cloud storage (Firestore DB)
-* Camera API
+* Camera API (For taking a picture of the barcode)
 * Integrating with Web service (HTML parsing)
-* Location-awareness
+* Location-awareness (The store is chosen based on the location)
 
 
 ### What other technologies, libraries you used in your project.
@@ -86,12 +86,14 @@ Google ML kit has an example project with quite a few examples. Ideally, we woul
 
 It took us a long time to realise that grocery stores do not provide any good APIs for requesting product information. None of the bigger grocery stores do not return data in an easily parseable format like JSON, but they rather use templating systems that return HTML responses. This meant that when we initially planned to gather our price data by parsing JSON, we now had to parse HTML instead, which is a much more difficult task.
 
-What is more, we wanted to use WaybackMachine for finding data points about historic prices for products. Since we parse HTML, then this means that our parser is totally dependent on the design of the webpage. We managed to create a parser to read in data from the current Prisma webpage, but when we try to parse the webpage from 2020, we are 
+What is more, we wanted to use WaybackMachine for finding data points about historic prices for products. Since we parse HTML, then this means that our parser is totally dependent on the design of the webpage. We managed to create a parser to read in data from the current Prisma webpage, but when we try to parse a webpage from 2020, we cannot use the same HTML parser, as the webpage has changed. This means that parsing HTML for product info is not a viable nor sustainable solution, as the current design of stores might change in the future, thus causing our parsers to break as well.
 
 
 ### What would you add/do if you had more time?
 
-We would definitely add more stores in app options. It was quite difficult to get all the data from websites. Most of the e-shops do not use barcode search option thus making it difficult to get price info about the product. As well, parsing the data is much more difficult than we anticipated. 
+We would definitely add more stores in app options. It was quite difficult to get all the data from websites. Most of the e-shops do not use barcode search option thus making it difficult to get price info about the product. Parsing the data was also much more difficult than we anticipated.
+
+We would contact stores on whether they would be interested in providing a nicer API where we could get product information.
 
 Would have started earlier to implement the idea.
 
