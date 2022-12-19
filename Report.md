@@ -99,7 +99,9 @@ We would definitely add more stores in app options. It was quite difficult to ge
 
 We would contact stores on whether they would be interested in providing a nicer API where we could get product information.
 
-Would have started earlier to implement the idea.
+Add a search bar in the history view.
+
+Would have started earlier.
 
 ### What was the most challenging problem?
 
