@@ -38,8 +38,9 @@ Our project was developed using android studio. It was tested both on the simula
 
 ## The concept story
 
-As we all know, inflation has been brutal this year in Estonia. More people are focusing on saving money on groceries. Sometimes it is hard to notice the price’s change so we are creating the opportunity to check the price history of the items in the grocery store. 
-Our app will help Estonias look up the prices changes in grocery stores and will help to make a decision about what to buy. App will help buying the products whose prices have not been raised because of inflation. With our application you can scan the product barcode you will get the available price history of the product. 
+As we all know, inflation has been brutal this year in Estonia. More people are focusing on saving money on groceries. To give a better overview of the changing prices, we are providing the opportunity to check the price history of the items in the grocery store. 
+
+Our app will help to look up the price changes in Estonian grocery stores and will help to make a decision about what to buy. Because users can compare current prices to historic ones, users can make a more educated decision on whether to buy something or not. With our application you can scan the product barcode, and get available price history in a neat form. 
 
 ## Brief report about project experience
 
@@ -52,7 +53,7 @@ Our project uses:
 
 * Persistent Storage - Cloud storage (Firestore DB)
 * Camera API
-* Integrating with Web service(parsing)
+* Integrating with Web service (HTML parsing)
 * Location-awareness
 
 
@@ -71,7 +72,7 @@ Google Places API to get the store the user is located in.
 
 ### Who worked on what?
 
-* Karl Erik 
+* Karl Erik - permissions checks, integrating the firebase database storage, attempting data parsing via Wayback machine, presentation
 * Kaspar - integrating Google ML kit, prototyping in Figma, created the UI, added navigation
 * Karl-Martin - focused on the data parsing, added Firestore DB to the project and developed the wiki page.
 * Kristen - added getting the correct store based on gps location and some data parsing.
@@ -83,9 +84,14 @@ Although it wasn't initially planned like this, we ended up implementing feature
 ### What went south?
 Google ML kit has an example project with quite a few examples. Ideally, we would have replaced our barcode scanning view with video object detection (identical to this https://i.imgur.com/vPzrCF4.gif) however implementing this proved to be much more challenging than expected. Example code from the Google ML project is written 2 years ago and the project dependencies clashed with ours and we couldn't find a way to make it work. So our only option was to create everything from scratch. If we had managed to add this it would have substantially improved the user experience of our application but for now we settled on a simpler solution.
 
+It took us a long time to realise that grocery stores do not provide any good APIs for requesting product information. None of the bigger grocery stores do not return data in an easily parseable format like JSON, but they rather use templating systems that return HTML responses. This meant that when we initially planned to gather our price data by parsing JSON, we now had to parse HTML instead, which is a much more difficult task.
+
+What is more, we wanted to use WaybackMachine for finding data points about historic prices for products. Since we parse HTML, then this means that our parser is totally dependent on the design of the webpage. We managed to create a parser to read in data from the current Prisma webpage, but when we try to parse the webpage from 2020, we are 
+
+
 ### What would you add/do if you had more time?
 
-We would definitely add more stores in app options. It was quite difficult to get all the data from websites. Most of the e-shops do not use barcode search option thus making it difficult to get price info about the product. As well, parsing it is much more difficult for dynamic websites. 
+We would definitely add more stores in app options. It was quite difficult to get all the data from websites. Most of the e-shops do not use barcode search option thus making it difficult to get price info about the product. As well, parsing the data is much more difficult than we anticipated. 
 
 Would have started earlier to implement the idea.
 
