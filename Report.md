@@ -103,7 +103,7 @@ Would have started earlier to implement the idea.
 
 ### What was the most challenging problem?
 
-Definitely trying to get info from the dynamic websites. This we did not manage for the prototype because of the time issues.  
+Definitely trying to get info from the dynamic websites. We did not manage to implement this fully for the prototype, as we realised too late that the stores just don't provide a reliable API for this.  
 
 
 ## OWASP report
