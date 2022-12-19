@@ -42,6 +42,10 @@ As we all know, inflation has been brutal this year in Estonia. More people are 
 
 Our app will help to look up the price changes in Estonian grocery stores and will help to make a decision about what to buy. Because users can compare current prices to historic ones, users can make a more educated decision on whether to buy something or not. With our application you can scan the product barcode, and get available price history in a neat form. 
 
+A user can go to a shop and use their phone to scan in the barcode of a product. This makes a request to the store's API and saves the product's information (including price) at the current time. The user can then view the product's previous prices and decide whether they find the price difference too huge to support it by buying the product.
+
+Each user-made scan provides a datapoint at a certain timestamp. This data is then saved to a database and can be used in the future as a datapoint for comparing prices. In a way, we are crowd-sourcing historic grocery store product information/prices.
+
 ## Brief report about project experience
 
 
