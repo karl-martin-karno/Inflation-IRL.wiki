@@ -4,7 +4,7 @@
 
 This is an Android app made as a part of Mobile Application Development course. The app is written in Kotlin and built using Gradle. 
 
-Video link: [https://drive.google.com/file/d/1RhqHx-LwBboNke0LQmTVEa75Yx1zjBTZ/view?usp=share_link]()
+Video link: [https://drive.google.com/file/d/1RhqHx-LwBboNke0LQmTVEa75Yx1zjBTZ/view?usp=share_link](https://drive.google.com/file/d/1RhqHx-LwBboNke0LQmTVEa75Yx1zjBTZ/view?usp=share_link](https://github.com/karl-martin-karno/Inflation-IRL/wiki/Report)
 
 An app that gives information about historic grocery store prices can provide useful information for individuals, businesses, and policymakers by allowing them to monitor changes in the cost of living and the prices of specific grocery items. This can help people make informed decisions about their budgets and consumption patterns, and it can also provide insights into economic trends and conditions.
 
